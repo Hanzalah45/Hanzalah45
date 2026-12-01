@@ -1,6 +1,8 @@
 # Hanzalah Muhammad Sohail
 
-**Full stack developer. I fix and extend existing Laravel, Node.js and React applications, and build the parts most teams stall on: Stripe billing, third party API integrations, roles and permissions, AI features.**
+**Stripe developer and full stack developer. I fix and build Stripe subscriptions, Stripe Connect, webhooks, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React applications, plus third party API integrations, roles and permissions, and AI features.**
+
+[Hire me on Upwork](https://www.upwork.com/freelancers/~01b3e216db1f39f00b) · [Stripe webhook or payment bug fix](https://www.upwork.com/services/product/development-it-your-stripe-webhook-or-payment-bug-fixed-failed-events-pending-orders-2126894833813963507) · [Stripe Connect payouts and split payments](https://www.upwork.com/services/product/development-it-stripe-connect-payouts-and-split-payments-set-up-for-your-marketplace-app-2127225452006148813)
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -23,7 +25,7 @@
 | Area | Typical work |
 | --- | --- |
 | Rescue and takeover | Broken updates, failed deployments, payment bugs, half finished builds from another developer |
-| Payments | Stripe subscriptions and recurring billing, webhooks that stay in sync, PayPal, custom gateways |
+| Payments | Stripe subscriptions and recurring billing, Stripe Connect payouts and split payments, webhooks that stay in sync, PayPal, custom payment gateways |
 | Integrations | Shopify, Klaviyo, Twilio and A2P 10DLC, CRMs, GoHighLevel, Zapier, n8n |
 | AI features | OpenAI API chat, document extraction, tool calling built into existing products |
 | Web apps and SaaS | Admin dashboards, customer portals, role based access, multi tenant back ends |
