@@ -1,8 +1,8 @@
-# Hanzalah Muhammad Sohail
+# Hanzalah Seikhai (Hanzalah Muhammad Sohail)
 
 **Stripe developer and full stack developer. I fix and build Stripe subscriptions, Stripe Connect, webhooks, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React applications, plus third party API integrations, roles and permissions, and AI features.**
 
-[Hire me on Upwork](https://www.upwork.com/freelancers/~01b3e216db1f39f00b) · [Stripe webhook or payment bug fix](https://www.upwork.com/services/product/development-it-your-stripe-webhook-or-payment-bug-fixed-failed-events-pending-orders-2126894833813963507) · [Stripe Connect payouts and split payments](https://www.upwork.com/services/product/development-it-stripe-connect-payouts-and-split-payments-set-up-for-your-marketplace-app-2127225452006148813)
+[Portfolio](https://hanzalah-seikhai.vercel.app) · [Hire me on Upwork](https://www.upwork.com/freelancers/~01b3e216db1f39f00b) · [Stripe webhook or payment bug fix](https://www.upwork.com/services/product/development-it-your-stripe-webhook-or-payment-bug-fixed-failed-events-pending-orders-2126894833813963507) · [Stripe Connect payouts and split payments](https://www.upwork.com/services/product/development-it-stripe-connect-payouts-and-split-payments-set-up-for-your-marketplace-app-2127225452006148813)
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -48,9 +48,26 @@ Client work lives in private repositories. Live examples and client reviews are 
 - Small pull requests with a note on what changed and how to test it
 - Documented handover at the end
 
+## Notes on Stripe problems
+
+Short write-ups of the Stripe bugs I fix most often, with the checks in the order I run them.
+
+- [Customer paid but the order is still pending](https://hanzalah-seikhai.vercel.app/blog/stripe-customer-paid-order-still-pending/)
+- [Stripe webhook signature verification failed in Laravel](https://hanzalah-seikhai.vercel.app/blog/stripe-webhook-signature-verification-failed-laravel/)
+- [Stripe subscription payment failed](https://hanzalah-seikhai.vercel.app/blog/stripe-subscription-failed-payment-handling/)
+- [Stripe charged the customer twice](https://hanzalah-seikhai.vercel.app/blog/stripe-duplicate-charges-idempotency/)
+- [Laravel Cashier webhook not working](https://hanzalah-seikhai.vercel.app/blog/laravel-cashier-stripe-webhook-not-working/)
+- [Stripe Connect split payments in Laravel](https://hanzalah-seikhai.vercel.app/blog/stripe-connect-split-payments-laravel/)
+- [Stripe Checkout vs Payment Intents](https://hanzalah-seikhai.vercel.app/blog/stripe-checkout-vs-payment-intents/)
+- [Stripe in a Lovable or Supabase app](https://hanzalah-seikhai.vercel.app/blog/stripe-supabase-lovable-payment-not-updating/)
+- [How to hire a Stripe developer](https://hanzalah-seikhai.vercel.app/blog/hire-a-stripe-developer/)
+
+All notes: https://hanzalah-seikhai.vercel.app/blog/
+
 ## Links
 
-- Portfolio: https://hanzalah-official.netlify.app/profile/portfolio/index.html
+- Portfolio: https://hanzalah-seikhai.vercel.app
+- About: https://hanzalah-seikhai.vercel.app/about/
 - Upwork: https://www.upwork.com/freelancers/~01b3e216db1f39f00b
 - LinkedIn: https://www.linkedin.com/in/hanzalah-seikhai-9a4907227
 
