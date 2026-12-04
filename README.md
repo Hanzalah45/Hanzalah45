@@ -1,8 +1,12 @@
 # Hanzalah Seikhai (Hanzalah Muhammad Sohail)
 
-**Stripe developer and full stack developer. I fix and build Stripe subscriptions, Stripe Connect, webhooks, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React applications, plus third party API integrations, roles and permissions, and AI features.**
+**Stripe Certified Professional Developer and full stack developer. I fix and build Stripe subscriptions, Stripe Connect, webhooks, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React applications, plus third party API integrations, roles and permissions, and AI features.**
 
 [Portfolio](https://hanzalah-seikhai.vercel.app) · [Hire me on Upwork](https://www.upwork.com/freelancers/~01b3e216db1f39f00b) · [Stripe webhook or payment bug fix](https://www.upwork.com/services/product/development-it-your-stripe-webhook-or-payment-bug-fixed-failed-events-pending-orders-2126894833813963507) · [Stripe Connect payouts and split payments](https://www.upwork.com/services/product/development-it-stripe-connect-payouts-and-split-payments-set-up-for-your-marketplace-app-2127225452006148813)
+
+[![Stripe Certified Professional Developer](https://img.shields.io/badge/Stripe_Certified-Professional_Developer-635BFF?style=flat-square&logo=stripe&logoColor=white)](https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103)
+
+Stripe Certified Professional Developer, credential ID 202677013. [Verify the credential](https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103).
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -69,6 +73,7 @@ All notes: https://hanzalah-seikhai.vercel.app/blog/
 - Portfolio: https://hanzalah-seikhai.vercel.app
 - About: https://hanzalah-seikhai.vercel.app/about/
 - Upwork: https://www.upwork.com/freelancers/~01b3e216db1f39f00b
+- Stripe certification: https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103
 - LinkedIn: https://www.linkedin.com/in/hanzalah-seikhai-9a4907227
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Hanzalah45&show_icons=true&count_private=true&hide_border=true&theme=default)
