@@ -29,7 +29,7 @@ Stripe Certified Professional Developer, credential ID 202677013. [Verify the cr
 | Area | Typical work |
 | --- | --- |
 | Rescue and takeover | Broken updates, failed deployments, payment bugs, half finished builds from another developer |
-| Payments | Stripe subscriptions and recurring billing, Stripe Connect payouts and split payments, webhooks that stay in sync, PayPal, custom payment gateways |
+| Payments | Stripe subscriptions and recurring billing, Stripe Connect payouts and split payments, webhooks that stay in sync, PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and custom payment gateways |
 | Integrations | Shopify, Klaviyo, Twilio and A2P 10DLC, CRMs, GoHighLevel, Zapier, n8n |
 | AI features | OpenAI API chat, document extraction, tool calling built into existing products |
 | Web apps and SaaS | Admin dashboards, customer portals, role based access, multi tenant back ends |
@@ -72,7 +72,12 @@ All notes: https://hanzalah-seikhai.vercel.app/blog/
 
 - Portfolio: https://hanzalah-seikhai.vercel.app
 - About: https://hanzalah-seikhai.vercel.app/about/
+- Hire a Stripe developer: https://hanzalah-seikhai.vercel.app/stripe-developer/
+- Payment gateway integration: https://hanzalah-seikhai.vercel.app/payment-gateways/
+- Stripe webhook code examples: https://github.com/Hanzalah45/stripe-webhook-examples
 - Upwork: https://www.upwork.com/freelancers/~01b3e216db1f39f00b
+- Fiverr: https://www.fiverr.com/hanzalahsohail
+- Contra: https://contra.com/hanzalah_seikhai_0uqt0c3y
 - Stripe certification: https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103
 - LinkedIn: https://www.linkedin.com/in/hanzalah-seikhai-9a4907227
 
