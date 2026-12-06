@@ -1,12 +1,12 @@
 # Hanzalah Seikhai (Hanzalah Muhammad Sohail)
 
-**Stripe Certified Professional Developer and full stack developer. I fix and build Stripe subscriptions, Stripe Connect, webhooks, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React applications, plus third party API integrations, roles and permissions, and AI features.**
+**Stripe Professional Payments Developer and full stack developer. I fix and build Stripe subscriptions, Stripe Connect, webhooks, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React applications, plus third party API integrations, roles and permissions, and AI features.**
 
 [Portfolio](https://hanzalah-seikhai.vercel.app) · [Hire me on Upwork](https://www.upwork.com/freelancers/~01b3e216db1f39f00b) · [Stripe webhook or payment bug fix](https://www.upwork.com/services/product/development-it-your-stripe-webhook-or-payment-bug-fixed-failed-events-pending-orders-2126894833813963507) · [Stripe Connect payouts and split payments](https://www.upwork.com/services/product/development-it-stripe-connect-payouts-and-split-payments-set-up-for-your-marketplace-app-2127225452006148813)
 
-[![Stripe Certified Professional Developer](https://img.shields.io/badge/Stripe_Certified-Professional_Developer-635BFF?style=flat-square&logo=stripe&logoColor=white)](https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103)
+[![Stripe Professional Payments Developer](https://img.shields.io/badge/Stripe-Professional_Payments_Developer-635BFF?style=flat-square&logo=stripe&logoColor=white)](https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103)
 
-Stripe Certified Professional Developer, credential ID 202677013. [Verify the credential](https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103).
+Stripe Professional Payments Developer, credential ID 202677013. [Verify the credential](https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103).
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -43,7 +43,7 @@ Stripe Certified Professional Developer, credential ID 202677013. [Verify the cr
 
 Both run on invented data with bundled mocks. Each README lists what was and was not tested against real services.
 
-Client work lives in private repositories. Live examples and client reviews are on my portfolio and Upwork profile.
+Client work lives in private repositories. Live examples and client reviews are on my portfolio and on my [Upwork profile](https://www.upwork.com/freelancers/~01b3e216db1f39f00b).
 
 ## How I work
 
@@ -75,7 +75,7 @@ All notes: https://hanzalah-seikhai.vercel.app/blog/
 - Hire a Stripe developer: https://hanzalah-seikhai.vercel.app/stripe-developer/
 - Payment gateway integration: https://hanzalah-seikhai.vercel.app/payment-gateways/
 - Stripe webhook code examples: https://github.com/Hanzalah45/stripe-webhook-examples
-- Upwork: https://www.upwork.com/freelancers/~01b3e216db1f39f00b
+- [Upwork profile for Stripe, webhook and payment integration work](https://www.upwork.com/freelancers/~01b3e216db1f39f00b)
 - Fiverr: https://www.fiverr.com/hanzalahsohail
 - Contra: https://contra.com/hanzalah_seikhai_0uqt0c3y
 - Stripe certification: https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103
