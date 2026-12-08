@@ -13,4 +13,5 @@ Now working on: laravel-stripe-event-guard, so each Stripe event runs once in La
 Free tool: https://hanzalah-seikhai.vercel.app/tools/stripe-webhook-signature-checker/
 Site: https://hanzalah-seikhai.vercel.app
 LinkedIn: https://www.linkedin.com/in/hanzalah-seikhai
+Upwork: https://www.upwork.com/freelancers/them19
 X: https://x.com/hanzalahseikhai
